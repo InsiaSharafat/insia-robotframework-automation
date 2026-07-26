@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.6 on win32)" generated="2026-07-26T19:21:56.283810" rpa="false" schemaversion="5">
+<suite id="s1" name="Portfolio" source="C:\Users\Ali Muhazib\Projects\insia-robotframework-automation\portfolio.robot">
+<test id="s1-t1" name="Open Homepage And Verify Title" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-07-26T19:21:56.788007" level="INFO">Opening browser 'Chrome' to base url 'https://insia-portfolio.vercel.app/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-07-26T19:21:56.787648" elapsed="1.359345"/>
+</kw>
+<kw name="Get Title" owner="SeleniumLibrary">
+<msg time="2026-07-26T19:21:58.870318" level="INFO">${title} = Insia Sharafat | Software QA Engineer Portfolio</msg>
+<var>${title}</var>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2026-07-26T19:21:58.166429" elapsed="0.704003"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${title}</arg>
+<arg>Insia Sharafat</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-07-26T19:21:58.871080" elapsed="0.001013"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-07-26T19:21:58.872811" elapsed="2.371637"/>
+</kw>
+<doc>Opens the portfolio site and checks the page title loads correctly.</doc>
+<status status="PASS" start="2026-07-26T19:21:56.786139" elapsed="4.458587"/>
+</test>
+<test id="s1-t2" name="Fill And Submit Contact Form" line="16">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-07-26T19:22:01.246790" level="INFO">Opening browser 'Chrome' to base url 'https://insia-portfolio.vercel.app/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-07-26T19:22:01.246521" elapsed="2.456872"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-07-26T19:22:03.706412" level="INFO">Typing text 'Insia Test' into text field 'id:contact-name'.</msg>
+<arg>id:contact-name</arg>
+<arg>Insia Test</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-26T19:22:03.705545" elapsed="0.303169"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-07-26T19:22:04.009741" level="INFO">Typing text 'insia@example.com' into text field 'id:contact-email'.</msg>
+<arg>id:contact-email</arg>
+<arg>insia@example.com</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-26T19:22:04.009231" elapsed="0.161021"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-07-26T19:22:04.171010" level="INFO">Typing text 'This is a test message.' into text field 'id:contact-message'.</msg>
+<arg>id:contact-message</arg>
+<arg>This is a test message.</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-26T19:22:04.170650" elapsed="0.148018"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>xpath://button[contains(text(),'Send Message')]</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-07-26T19:22:04.319150" elapsed="0.359685"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-07-26T19:22:04.679602" level="INFO">Clicking element 'xpath://button[contains(text(),'Send Message')]'.</msg>
+<arg>xpath://button[contains(text(),'Send Message')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-26T19:22:04.679250" elapsed="0.083170"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Thank you! Your message has been noted</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-07-26T19:22:04.762872" elapsed="0.023073"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-07-26T19:22:04.786395" elapsed="2.333338"/>
+</kw>
+<doc>Fills the contact form with valid data and verifies the success message appears.</doc>
+<status status="PASS" start="2026-07-26T19:22:01.245722" elapsed="5.874467"/>
+</test>
+<status status="PASS" start="2026-07-26T19:21:56.286055" elapsed="10.836181"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Portfolio" id="s1" pass="2" fail="0" skip="0">Portfolio</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
